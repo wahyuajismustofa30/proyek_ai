@@ -26,8 +26,8 @@ export const CONFIG = {
 
   // Aset merek
   img: {
-    maskot: 'https://drive.dekeku.my.id/storage/old/artoprinting/brand/maskot.webp',
-    fallbackProduk: 'https://drive.dekeku.my.id/storage/old/artoprinting/brand/logo-arto-printing.webp',
+    maskot: 'https://ik.imagekit.io/mustofa/web/artoprinting/brand/maskot.webp',
+    fallbackProduk: 'https://ik.imagekit.io/mustofa/web/artoprinting/brand/logo-arto-printing.webp',
   },
 
   // Katalog di beranda
